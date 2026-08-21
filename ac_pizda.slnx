@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ac_pizda/ac_pizda.vcxproj" Id="ec00412d-7c5e-447d-992c-0e86365ed547" />
+</Solution>
